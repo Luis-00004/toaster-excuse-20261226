@@ -6,6 +6,8 @@
 
 Luis's entry for the make.fun bounty "The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast".
 
+Bounty: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076
+
 ## The line
 
 You keep calling me the bread tanning bed for guests, so this morning I finally gave your toast a proper sunburn.
